@@ -1,0 +1,61 @@
+body {
+  --cor-1: #fff;
+  --cor-2: #000;
+  --cor-p1: rgba(66, 141, 240, 1);
+  --cor-p2: rgba(14, 251, 173, 1);
+  --cor-fundo: rgba(66, 141, 240, 1);
+  --cor-header: #fff;
+  --cor-fundo-sobre: #fff;
+}
+
+body.dark {
+  --cor-header: #000;
+  --cor-2: #fff;
+  --cor-p1: rgba(66, 141, 240, 1);
+  --cor-p2: rgba(60, 170, 134, 1);
+  --cor-fundo: rgba(43, 74, 114, 1);
+  --cor-fundo-sobre: rgba(43, 74, 114, 1);
+}
+
+body.dark .text-sobre h1,
+body.dark .tecnicas h1,
+body.dark .projetos-container h1,
+body.dark .text-sobre p,
+body.dark .contato-container > h1 {
+  color: #fff;
+}
+.contato-container > h1,
+.text-sobre h1,
+.tecnicas h1,
+.projetos-container h1{
+font-size: 52px;
+}
+
+.tema {
+  fill: var(--cor-p1);
+  transition: 0.3s;
+}
+
+body.dark .tema {
+  transform: rotate(180deg);
+}
+
+.cor-1 {
+  color: var(--cor-1);
+}
+.cor-2 {
+  color: var(--cor-2);
+}
+.cor-p1 {
+  color: var(--cor-p1);
+}
+.cor-p2 {
+  color: var(--cor-p2);
+}
+.cor-fundo {
+  color: var(--cor-fundo);
+}
+
+nav ul {
+  color: rgba(146, 156, 169, 1);
+}

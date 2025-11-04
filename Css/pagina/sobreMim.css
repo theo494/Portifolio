@@ -1,0 +1,62 @@
+.sobre-bg {
+  background: var(--cor-fundo-sobre);
+}
+
+.sobre-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 80vh;
+  justify-items: center;
+  align-items: center;
+}
+
+.text-sobre {
+  max-width: 45ch;
+  text-align: justify;
+}
+
+.text-sobre p {
+  font-size: 20px;
+}
+
+.text-sobre h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.foto-sobre {
+  max-width: 80%;
+}
+
+.foto-sobre img {
+  animation: imagem linear 10s infinite;
+}
+
+@keyframes imagem {
+  50% {
+    transform: translateY(100px);
+  }
+  75% {
+    transform: translateY(-100px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@media (max-width: 1000px) {
+  .text-sobre p {
+    font-size: 18px;
+  }
+}
+@media (max-width: 800px) {
+  .sobre-content {
+    grid-template-columns: 1fr;
+  }
+  .foto-sobre img {
+    animation: none;
+  }
+  .text-sobre p {
+    font-size: 16px;
+  }
+}
